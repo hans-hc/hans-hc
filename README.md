@@ -4,9 +4,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/byhanshc)
 
 
-I'm currently studying Computer Science at McMaster University.
-
-![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hans-hc&theme=radical)
+I'm currently studying Computer Science at McMaster University!
 
 Here are a few languages, frameworks, and design tools I've worked with:
 <p align="left">
