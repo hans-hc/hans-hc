@@ -6,8 +6,4 @@
 
 I'm currently studying Computer Science at McMaster University!
 
-Here are a few languages, frameworks, and design tools I've worked with:
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,py,ts,js,cs,c,html,css,react,nodejs,flask,latex,git,github,mysql,vscode,visualstudio,unity,blender,ps,lightroom,davinci&theme=dark&perline=10" />
-</p>
 Feel free to reach out via my email, LinkedIn or socials!
