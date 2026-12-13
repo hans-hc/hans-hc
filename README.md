@@ -2,7 +2,7 @@
 
 ## hi there, i'm hansen!
 
-[email](mailto:hansencheng859@gmail.com) ⋅ [LinkedIn](https://linkedin.com/in/hansencheng-hc/) ⋅ [instagram](https://instagram.com/byhanshc)
+[email](mailto:hansencheng859@gmail.com) ⋅ [LinkedIn](https://linkedin.com/in/hansencheng-hc/) ⋅ [instagram](https://instagram.com/byhanshc) ⋅ [portfolio](https://www.hanshc.com/)
 
 cs @ mcmaster university
 
